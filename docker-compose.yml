@@ -1,0 +1,37 @@
+# ASYLUM DIGITAL - avvio rapido con Docker:  docker compose up
+# Poi aprire http://localhost:8000
+#
+# ATTENZIONE: le password qui sotto sono valori DIMOSTRATIVI, validi solo per provare il
+# prototipo sul proprio computer. Non usarli per un'installazione reale.
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: asylum_digital
+      POSTGRES_USER: asylum
+      POSTGRES_PASSWORD: asylum-demo
+    volumes:
+      - dati-database:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U asylum -d asylum_digital"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  app:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql+psycopg://asylum:asylum-demo@db:5432/asylum_digital
+      SECRET_KEY: chiave-dimostrativa-solo-per-la-prova-locale
+      ADMIN_EMAIL: amministratore@asylum.example
+      ADMIN_PASSWORD: amministratore
+      VISITOR_PASSWORD: visitatore
+    ports:
+      - "8000:8000"
+
+volumes:
+  dati-database:

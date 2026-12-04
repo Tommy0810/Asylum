@@ -1,0 +1,16 @@
+flowchart LR
+  V(["Visitatore"])
+  A(["Amministratore"])
+  subgraph Sistema["ASYLUM DIGITAL"]
+    U1(("Consultare sale<br/>e catalogo"))
+    U2(("Registrarsi<br/>e accedere"))
+    U3(("Prenotare<br/>una visita"))
+    U4(("Annullare la propria<br/>prenotazione"))
+    U5(("Lasciare una<br/>valutazione"))
+    U6(("Confermare o annullare<br/>prenotazioni"))
+    U7(("Gestire il catalogo"))
+    U8(("Consultare visitatori<br/>e feedback"))
+    U9(("Consultare la<br/>dashboard"))
+  end
+  V --- U1 & U2 & U3 & U4 & U5
+  A --- U6 & U7 & U8 & U9

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Il museo - ASylum Museo delle Arti Marinare</title>
+  <link rel="icon" href="/assets/img/favicon.svg">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <a class="logo" href="/index.html">AS<span>ylum</span><small>Museo delle Arti Marinare</small></a>
+      <ul class="menu">
+        <li><a href="/index.html">Home</a></li>
+        <li><a href="/museo.html" class="active">Il museo</a></li>
+        <li><a href="/prenota.html" class="prenota">Prenota</a></li>
+        <li><a id="nav-account" href="/login.html">Accedi</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="page-title">
+    <div class="container">
+      <h1>Il museo</h1>
+      <p>Storia, orari e tariffe</p>
+    </div>
+  </div>
+
+  <section class="section-white">
+    <div class="container two-columns">
+      <div>
+        <h2>Dall'Asilo Calcagno all'ASylum</h2>
+        <p>Il museo ha sede nell'ex Asilo Calcagno, edificio dei primi del Novecento nel borgo marinaro di
+          Vaccarella, rimasto inutilizzato per decenni. Nel 2022 la Regione Siciliana ha finanziato la sua
+          trasformazione in museo delle tradizioni marinare, inaugurato il 29 aprile 2026.</p>
+        <p>Il nome gioca sul doppio significato della parola inglese <em>asylum</em> (rifugio) e ricorda
+          l'antica funzione dell'edificio.</p>
+      </div>
+      <figure style="margin:0">
+        <img src="/assets/img/museo/facciata.jpg" alt="La facciata illuminata dell'ex Asilo infantile Calcagno con l'insegna del museo ASylum">
+        <figcaption class="small">L'ingresso del museo: sulla facciata e' ancora visibile la scritta "Asilo infantile Calcagno"</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section-white">
+    <div class="container two-columns" style="align-items:start">
+      <div>
+        <h2>Orari</h2>
+        <p>Tutti i giorni<br><strong>9:00 - 13:00</strong> e <strong>16:00 - 20:00</strong></p>
+        <p>Indirizzo: ex Asilo Calcagno, borgo di Vaccarella, Milazzo (ME)</p>
+      </div>
+      <div>
+        <h2>Tariffe</h2>
+        <table id="tariffs"></table>
+        <p class="small">Gruppi da 10 a 24 persone: sconto del 20%. Da 25 persone: sconto del 30%.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <strong>ASylum - Museo delle Arti Marinare</strong> &middot; ex Asilo Calcagno, borgo di Vaccarella, Milazzo (ME)
+      &middot; Aperto tutti i giorni 9:00-13:00 e 16:00-20:00
+    </div>
+  </footer>
+  <script src="/js/api.js"></script>
+  <script src="/js/museo.js"></script>
+</body>
+</html>

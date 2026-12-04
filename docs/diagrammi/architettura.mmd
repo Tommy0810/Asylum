@@ -1,0 +1,10 @@
+flowchart LR
+  B["Browser<br/>HTML · CSS · JavaScript<br/>(sito pubblico e area admin)"]
+  subgraph S["Server Python"]
+    F["FastAPI<br/>API REST /api/..."]
+    O["SQLAlchemy<br/>(modelli)"]
+  end
+  D[("PostgreSQL<br/>8 tabelle")]
+  B -- "richieste HTTP con Fetch API<br/>dati in formato JSON<br/>token JWT dopo il login" --> F
+  F --> O -- "SQL" --> D
+  F -. "invia anche le pagine<br/>HTML, CSS, JS e immagini" .-> B

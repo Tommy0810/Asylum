@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visitatori - Area amministrativa ASylum</title>
+  <link rel="icon" href="/assets/img/favicon.svg">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body>
+  <div class="admin-layout">
+    <nav class="sidebar">
+      <a class="logo" href="/index.html">AS<span>ylum</span><small>Area amministrativa</small></a>
+      <a class="link" href="/admin/index.html">Dashboard</a>
+      <a class="link" href="/admin/prenotazioni.html">Prenotazioni</a>
+      <a class="link" href="/admin/catalogo.html">Catalogo</a>
+      <a class="link active" href="/admin/visitatori.html">Visitatori</a>
+      <a class="link" href="/admin/feedback.html">Feedback</a>
+      <button class="btn btn-chiaro btn-piccolo" onclick="logout()">Esci</button>
+    </nav>
+    <main class="admin-main">
+      <h1>Visitatori</h1>
+      <p class="small">Visitatori registrati al sito (i nominativi sono dati di prova).</p>
+      <div class="table-scroll"><table id="visitors"></table></div>
+    </main>
+  </div>
+  <script src="/js/api.js"></script>
+  <script src="/js/admin.js"></script>
+  <script src="/js/admin-visitatori.js"></script>
+</body>
+</html>

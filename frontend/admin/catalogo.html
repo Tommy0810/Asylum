@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catalogo - Area amministrativa ASylum</title>
+  <link rel="icon" href="/assets/img/favicon.svg">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body>
+  <div class="admin-layout">
+    <nav class="sidebar">
+      <a class="logo" href="/index.html">AS<span>ylum</span><small>Area amministrativa</small></a>
+      <a class="link" href="/admin/index.html">Dashboard</a>
+      <a class="link" href="/admin/prenotazioni.html">Prenotazioni</a>
+      <a class="link active" href="/admin/catalogo.html">Catalogo</a>
+      <a class="link" href="/admin/visitatori.html">Visitatori</a>
+      <a class="link" href="/admin/feedback.html">Feedback</a>
+      <button class="btn btn-chiaro btn-piccolo" onclick="logout()">Esci</button>
+    </nav>
+    <main class="admin-main">
+      <h1>Catalogo</h1>
+      <div class="box" style="margin-bottom:24px">
+        <h2 id="form-title" style="font-family:inherit;font-size:18px;margin-top:0">Nuova scheda</h2>
+        <form class="form" id="item-form">
+          <input type="hidden" id="item-id">
+          <div class="form-row">
+            <div><label for="title">Titolo</label><input id="title" required maxlength="160"></div>
+            <div><label for="inventory_code">Codice inventario</label><input id="inventory_code" required maxlength="40"></div>
+          </div>
+          <div class="form-row">
+            <div><label for="category_id">Categoria</label><select id="category_id" required></select></div>
+            <div><label for="room_id">Sala</label><select id="room_id"><option value="">Nessuna</option></select></div>
+          </div>
+          <div><label for="image">Immagine (percorso o indirizzo)</label><input id="image" placeholder="/assets/img/museo/facciata.jpg"></div>
+          <div><label for="description">Descrizione</label><textarea id="description" rows="3" required></textarea></div>
+          <div class="messaggio" id="message"></div>
+          <div>
+            <button class="btn" type="submit">Salva</button>
+            <button class="btn btn-chiaro" type="button" onclick="resetForm()">Annulla modifica</button>
+          </div>
+        </form>
+      </div>
+      <div class="table-scroll"><table id="items"></table></div>
+    </main>
+  </div>
+  <script src="/js/api.js"></script>
+  <script src="/js/admin.js"></script>
+  <script src="/js/admin-catalogo.js"></script>
+</body>
+</html>

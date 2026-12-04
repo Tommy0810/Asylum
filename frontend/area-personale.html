@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Area personale - ASylum Museo delle Arti Marinare</title>
+  <link rel="icon" href="/assets/img/favicon.svg">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <a class="logo" href="/index.html">AS<span>ylum</span><small>Museo delle Arti Marinare</small></a>
+      <ul class="menu">
+        <li><a href="/index.html">Home</a></li>
+        <li><a href="/museo.html">Il museo</a></li>
+        <li><a href="/prenota.html" class="prenota">Prenota</a></li>
+        <li><a id="nav-account" href="/login.html">Accedi</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="page-title">
+    <div class="container">
+      <h1 id="welcome">Area personale</h1>
+      <p>Le tue prenotazioni e la valutazione della visita</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <p><a class="btn" href="/prenota.html">Nuova prenotazione</a>
+         <button class="btn btn-chiaro" onclick="logout()">Esci</button></p>
+      <h2>Le mie prenotazioni</h2>
+      <div class="table-scroll"><table id="bookings"></table></div>
+    </div>
+  </section>
+
+  <section class="section-white">
+    <div class="container" style="max-width:600px">
+      <h2>Valuta la tua visita</h2>
+      <form class="form" id="feedback-form">
+        <div>
+          <label for="rating">Voto</label>
+          <select id="rating" required>
+            <option value="">Scegli...</option>
+            <option value="5">5 - Ottimo</option>
+            <option value="4">4 - Buono</option>
+            <option value="3">3 - Sufficiente</option>
+            <option value="2">2 - Scarso</option>
+            <option value="1">1 - Pessimo</option>
+          </select>
+        </div>
+        <div><label for="comment">Commento</label><textarea id="comment" rows="4" maxlength="1000"></textarea></div>
+        <div class="messaggio" id="message"></div>
+        <button class="btn" type="submit">Invia valutazione</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <strong>ASylum - Museo delle Arti Marinare</strong> &middot; ex Asilo Calcagno, borgo di Vaccarella, Milazzo (ME)
+      &middot; Aperto tutti i giorni 9:00-13:00 e 16:00-20:00
+    </div>
+  </footer>
+  <script src="/js/api.js"></script>
+  <script src="/js/area-personale.js"></script>
+</body>
+</html>

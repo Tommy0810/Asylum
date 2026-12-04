@@ -1,0 +1,61 @@
+erDiagram
+  USERS ||--o{ BOOKINGS : "effettua"
+  BOOKINGS ||--|{ TICKETS : "contiene"
+  TARIFFS ||--o{ TICKETS : "prezzo"
+  USERS |o--o{ FEEDBACK : "scrive"
+  CATEGORIES ||--o{ CULTURAL_ITEMS : "classifica"
+  ROOMS |o--o{ CULTURAL_ITEMS : "espone"
+  USERS {
+    int id PK
+    string first_name
+    string last_name
+    string email UK
+    string password_hash
+    string role "admin o visitor"
+    string city
+  }
+  BOOKINGS {
+    int id PK
+    int user_id FK
+    date visit_date
+    string time_slot
+    int people
+    decimal total
+    string status
+  }
+  TICKETS {
+    int id PK
+    int booking_id FK
+    int tariff_id FK
+    int quantity
+    decimal unit_price
+  }
+  TARIFFS {
+    int id PK
+    string name
+    decimal price
+  }
+  FEEDBACK {
+    int id PK
+    int user_id FK
+    int rating "1-5"
+    text comment
+  }
+  CATEGORIES {
+    int id PK
+    string name UK
+  }
+  ROOMS {
+    int id PK
+    string name
+    text description
+    string image
+  }
+  CULTURAL_ITEMS {
+    int id PK
+    string title
+    string inventory_code UK
+    text description
+    int category_id FK
+    int room_id FK
+  }

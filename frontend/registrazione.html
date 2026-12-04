@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registrazione - ASylum Museo delle Arti Marinare</title>
+  <link rel="icon" href="/assets/img/favicon.svg">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <a class="logo" href="/index.html">AS<span>ylum</span><small>Museo delle Arti Marinare</small></a>
+      <ul class="menu">
+        <li><a href="/index.html">Home</a></li>
+        <li><a href="/museo.html">Il museo</a></li>
+        <li><a href="/prenota.html" class="prenota">Prenota</a></li>
+        <li><a id="nav-account" href="/login.html">Accedi</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="page-title">
+    <div class="container"><h1>Registrati</h1><p>Crea un account per prenotare le visite</p></div>
+  </div>
+
+  <section>
+    <div class="container" style="max-width:560px">
+      <form class="box form" id="register-form">
+        <div class="form-row">
+          <div><label for="first_name">Nome</label><input id="first_name" required maxlength="80"></div>
+          <div><label for="last_name">Cognome</label><input id="last_name" required maxlength="80"></div>
+        </div>
+        <div><label for="email">E-mail</label><input type="email" id="email" required></div>
+        <div><label for="password">Password (almeno 8 caratteri)</label><input type="password" id="password" required minlength="8"></div>
+        <div><label for="city">Citta' (facoltativa)</label><input id="city" maxlength="80"></div>
+        <label style="font-weight:normal"><input type="checkbox" id="privacy" required style="width:auto">
+          Acconsento al trattamento dei miei dati per la gestione delle prenotazioni.</label>
+        <div class="messaggio" id="message"></div>
+        <button class="btn" type="submit">Crea account</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <strong>ASylum - Museo delle Arti Marinare</strong> &middot; ex Asilo Calcagno, borgo di Vaccarella, Milazzo (ME)
+      &middot; Aperto tutti i giorni 9:00-13:00 e 16:00-20:00
+    </div>
+  </footer>
+  <script src="/js/api.js"></script>
+  <script src="/js/registrazione.js"></script>
+</body>
+</html>
