@@ -1,4 +1,4 @@
-#ASYLUM
+# ASYLUM
 
 Prototipo di una piattaforma digitale per il museo delle arti marinare **ASylum** di Milazzo (ME)
 
