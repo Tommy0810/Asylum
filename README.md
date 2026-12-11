@@ -25,7 +25,7 @@ aziendali in un'impresa culturale*.
 
 ## Prova con Docker
 
-Basta avere installato [Docker Desktop](https://www.docker.com/products/docker-desktop/)
+Installare [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 
 1. Scaricare il progetto ed estrarlo.
 2. Aprire un terminale nella cartella del progetto(scrivere "cd" seguito dal percorso della cartella) ed eseguire:
